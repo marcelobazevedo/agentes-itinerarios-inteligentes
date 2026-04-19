@@ -1,0 +1,30 @@
+# Variáveis de Ambiente
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Ambientes Virtuais
+.venv/
+env/
+venv/
+ENV/
+
+# UV
+.uv/
+
+# Logs e Artefatos Gerados (Evita poluir o Git com histórico de execuções)
+logs/run_*.json
+docs/graph_*.png
+docs/graph_*.mmd
+
+# Mantém os exemplos originais se desejar, mas ignora os gerados
+!docs/grafo.png
+!docs/grafo.mmd
+
+# Docker
+postgres-data/
