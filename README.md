@@ -45,6 +45,12 @@ docker compose up -d --build
 - **Logs de Auditoria**: Verifique a pasta `logs/` após cada execução.
 - **Visualização do Fluxo**: Verifique a pasta `docs/` para ver o grafo daquela rodada.
 
+## Demonstração em Vídeo
+
+Para uma explicação detalhada sobre como configurar e utilizar a ferramenta, assista ao vídeo no link abaixo:
+
+👉 [**Vídeo de Demonstração e Uso**](https://drive.google.com/file/d/1Gow7qGU_WHlc2HRzkSdWZLy6Z7btaaBO/view?usp=sharing)
+
 ---
 
 ## Interfaces Disponíveis
